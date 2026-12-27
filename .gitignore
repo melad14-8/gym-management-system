@@ -1,0 +1,9 @@
+/build/
+/dist/
+/nbproject/private/
+# Runtime data (contains account details)
+/users.txt
+/members.txt
+/trainers.txt
+/classes.txt
+/payments.txt

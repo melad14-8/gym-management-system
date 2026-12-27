@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane prefHeight="620.0" prefWidth="950.0"
+           xmlns="http://javafx.com/javafx/25"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="controller.RegisterController"
+           style="-fx-background-color: linear-gradient(to bottom right, #F8FAFC, #EEF2FF, #E0F2FE);">
+
+    <children>
+
+        <HBox prefWidth="840" prefHeight="510"
+              maxWidth="840" maxHeight="510"
+              style="-fx-background-color: white;
+                     -fx-background-radius: 32;
+                     -fx-effect: dropshadow(gaussian, rgba(15,23,42,0.18), 35, 0, 0, 14);">
+
+            <children>
+
+                <VBox prefWidth="360" spacing="18"
+                      style="-fx-background-color: linear-gradient(to bottom right, #2563EB, #7C3AED);
+                             -fx-background-radius: 32 0 0 32;
+                             -fx-padding: 55 35;">
+
+                    <Label text="🏋  GYM PRO"
+                           style="-fx-text-fill: white;
+                                  -fx-font-size: 38;
+                                  -fx-font-weight: bold;" />
+
+                    <Label text="Create your account"
+                           style="-fx-text-fill: #DBEAFE;
+                                  -fx-font-size: 18;
+                                  -fx-font-weight: bold;" />
+
+                    <Label text="Join the system and start managing&#10;your gym data professionally."
+                           style="-fx-text-fill: #EEF2FF;
+                                  -fx-font-size: 16;
+                                  -fx-line-spacing: 7;" />
+
+                    <Region VBox.vgrow="ALWAYS"/>
+
+                    <Label text="Fast • Organized • Professional"
+                           style="-fx-text-fill: #C7D2FE;
+                                  -fx-font-size: 13;" />
+
+                </VBox>
+
+                <AnchorPane prefWidth="480" prefHeight="510">
+
+                    <children>
+
+                        <Label layoutX="70" layoutY="38"
+                               text="Create Account"
+                               style="-fx-text-fill: #0F172A;
+                                      -fx-font-size: 30;
+                                      -fx-font-weight: bold;" />
+
+                        <Label layoutX="72" layoutY="78"
+                               text="Fill your information to register"
+                               style="-fx-text-fill: #64748B;
+                                      -fx-font-size: 14;" />
+
+                        <TextField fx:id="txtName"
+                                   layoutX="70" layoutY="120"
+                                   prefWidth="320" prefHeight="42"
+                                   promptText="Full Name"
+                                   style="-fx-background-color: #F8FAFC;
+                                          -fx-background-radius: 14;
+                                          -fx-border-radius: 14;
+                                          -fx-border-color: #CBD5E1;
+                                          -fx-padding: 0 14;
+                                          -fx-font-size: 14;" />
+
+                        <TextField fx:id="txtUsername"
+                                   layoutX="70" layoutY="175"
+                                   prefWidth="320" prefHeight="42"
+                                   promptText="Username"
+                                   style="-fx-background-color: #F8FAFC;
+                                          -fx-background-radius: 14;
+                                          -fx-border-radius: 14;
+                                          -fx-border-color: #CBD5E1;
+                                          -fx-padding: 0 14;
+                                          -fx-font-size: 14;" />
+
+                        <PasswordField fx:id="txtPassword"
+                                       layoutX="70" layoutY="230"
+                                       prefWidth="320" prefHeight="42"
+                                       promptText="Password"
+                                       style="-fx-background-color: #F8FAFC;
+                                              -fx-background-radius: 14;
+                                              -fx-border-radius: 14;
+                                              -fx-border-color: #CBD5E1;
+                                              -fx-padding: 0 14;
+                                              -fx-font-size: 14;" />
+
+                        <TextField fx:id="txtPhone"
+                                   layoutX="70" layoutY="285"
+                                   prefWidth="150" prefHeight="42"
+                                   promptText="Phone"
+                                   style="-fx-background-color: #F8FAFC;
+                                          -fx-background-radius: 14;
+                                          -fx-border-radius: 14;
+                                          -fx-border-color: #CBD5E1;
+                                          -fx-padding: 0 14;
+                                          -fx-font-size: 14;" />
+
+                        <TextField fx:id="txtAge"
+                                   layoutX="240" layoutY="285"
+                                   prefWidth="150" prefHeight="42"
+                                   promptText="Age"
+                                   style="-fx-background-color: #F8FAFC;
+                                          -fx-background-radius: 14;
+                                          -fx-border-radius: 14;
+                                          -fx-border-color: #CBD5E1;
+                                          -fx-padding: 0 14;
+                                          -fx-font-size: 14;" />
+
+                        <Button text="Create Account"
+                                layoutX="70" layoutY="355"
+                                prefWidth="320" prefHeight="46"
+                                onAction="#createAccount"
+                                style="-fx-background-color: linear-gradient(to right, #16A34A, #22C55E);
+                                       -fx-text-fill: white;
+                                       -fx-font-size: 15;
+                                       -fx-font-weight: bold;
+                                       -fx-background-radius: 16;
+                                       -fx-cursor: hand;" />
+
+                        <Button text="Back To Login"
+                                layoutX="70" layoutY="415"
+                                prefWidth="320" prefHeight="42"
+                                onAction="#backToLogin"
+                                style="-fx-background-color: #EEF2FF;
+                                       -fx-text-fill: #2563EB;
+                                       -fx-font-size: 14;
+                                       -fx-font-weight: bold;
+                                       -fx-background-radius: 16;
+                                       -fx-cursor: hand;" />
+
+                        <Label fx:id="lblMessage"
+                               layoutX="70" layoutY="468"
+                               prefWidth="320"
+                               style="-fx-text-fill: #DC2626;
+                                      -fx-font-size: 13;
+                                      -fx-alignment: center;" />
+
+                    </children>
+
+                </AnchorPane>
+
+            </children>
+
+        </HBox>
+
+    </children>
+
+</StackPane>

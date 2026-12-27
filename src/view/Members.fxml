@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="650.0" prefWidth="1100.0"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controller.MemberController"
+            style="-fx-background-color: linear-gradient(to bottom right, #F8FAFC, #EEF2FF);">
+
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="15" prefHeight="85"
+              style="-fx-background-color: white; -fx-padding: 18 28;">
+            
+            <VBox spacing="3">
+                <Label text="Members Management"
+                       style="-fx-text-fill: #0F172A; -fx-font-size: 28; -fx-font-weight: bold;" />
+                <Label text="Add, view and manage gym members"
+                       style="-fx-text-fill: #64748B; -fx-font-size: 14;" />
+            </VBox>
+
+            <Pane prefWidth="520"/>
+
+            <Button text="Back To Dashboard"
+                    onAction="#goBack"
+                    prefHeight="42"
+                    style="-fx-background-color: #EEF2FF;
+                           -fx-text-fill: #2563EB;
+                           -fx-font-weight: bold;
+                           -fx-background-radius: 14;
+                           -fx-padding: 0 20;" />
+        </HBox>
+    </top>
+
+    <center>
+        <HBox spacing="24" style="-fx-padding: 28;">
+
+            <VBox spacing="16" prefWidth="330"
+                  style="-fx-background-color: white;
+                         -fx-background-radius: 24;
+                         -fx-padding: 24;">
+
+                <Label text="Add New Member"
+                       style="-fx-text-fill: #0F172A;
+                              -fx-font-size: 22;
+                              -fx-font-weight: bold;" />
+
+                <Label text="Full Name" style="-fx-text-fill: #334155; -fx-font-weight: bold;" />
+                <TextField fx:id="txtName" promptText="Enter member name"
+                           prefHeight="42"
+                           style="-fx-background-color: #F8FAFC;
+                                  -fx-border-color: #CBD5E1;
+                                  -fx-background-radius: 14;
+                                  -fx-border-radius: 14;
+                                  -fx-padding: 0 14;" />
+
+                <Label text="Phone Number" style="-fx-text-fill: #334155; -fx-font-weight: bold;" />
+                <TextField fx:id="txtPhone" promptText="Enter phone number"
+                           prefHeight="42"
+                           style="-fx-background-color: #F8FAFC;
+                                  -fx-border-color: #CBD5E1;
+                                  -fx-background-radius: 14;
+                                  -fx-border-radius: 14;
+                                  -fx-padding: 0 14;" />
+
+                <Label text="Age" style="-fx-text-fill: #334155; -fx-font-weight: bold;" />
+                <TextField fx:id="txtAge" promptText="Enter age"
+                           prefHeight="42"
+                           style="-fx-background-color: #F8FAFC;
+                                  -fx-border-color: #CBD5E1;
+                                  -fx-background-radius: 14;
+                                  -fx-border-radius: 14;
+                                  -fx-padding: 0 14;" />
+
+                <Button text="Add Member"
+                        onAction="#addMember"
+                        prefHeight="46"
+                        prefWidth="280"
+                        style="-fx-background-color: linear-gradient(to right, #2563EB, #7C3AED);
+                               -fx-text-fill: white;
+                               -fx-font-size: 14;
+                               -fx-font-weight: bold;
+                               -fx-background-radius: 16;" />
+
+                <HBox spacing="10">
+                    <Button text="Delete"
+                            onAction="#deleteMember"
+                            prefHeight="42"
+                            prefWidth="135"
+                            style="-fx-background-color: #FEE2E2;
+                                   -fx-text-fill: #DC2626;
+                                   -fx-font-weight: bold;
+                                   -fx-background-radius: 14;" />
+
+                    <Button text="Clear"
+                            onAction="#clearFields"
+                            prefHeight="42"
+                            prefWidth="135"
+                            style="-fx-background-color: #EEF2FF;
+                                   -fx-text-fill: #2563EB;
+                                   -fx-font-weight: bold;
+                                   -fx-background-radius: 14;" />
+                </HBox>
+
+            </VBox>
+
+            <VBox spacing="16" prefWidth="680"
+                  style="-fx-background-color: white;
+                         -fx-background-radius: 24;
+                         -fx-padding: 24;">
+
+                <Label text="Members List"
+                       style="-fx-text-fill: #0F172A;
+                              -fx-font-size: 22;
+                              -fx-font-weight: bold;" />
+
+                <TableView fx:id="tableMembers"
+                           prefHeight="470"
+                           prefWidth="620"
+                           style="-fx-background-color: #F8FAFC;
+                                  -fx-background-radius: 16;
+                                  -fx-border-radius: 16;
+                                  -fx-border-color: #E2E8F0;">
+
+                    <columns>
+                        <TableColumn fx:id="colName" text="Name" prefWidth="210" />
+                        <TableColumn fx:id="colPhone" text="Phone" prefWidth="210" />
+                        <TableColumn fx:id="colAge" text="Age" prefWidth="190" />
+                    </columns>
+
+                </TableView>
+
+            </VBox>
+
+        </HBox>
+    </center>
+
+</BorderPane>
